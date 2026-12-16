@@ -18,7 +18,7 @@ body {
 header {
   background: #7b241c;
   color: white;
-  padding: 25px;
+  padding: 15px;
   text-align: center;
 }
 nav {
@@ -46,33 +46,37 @@ nav a {
 }
 /* HERO */
 .hero {
-  position: relative;
-  min-height: 560px;
-  background: #000;
-  color: white;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 30px;
-  overflow: hidden;
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 1;
+    min-height: 0;
+    background: #fffaf0;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0;
+    overflow: hidden;
 }
 .hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-image: url("images/logo5.jpeg");
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: 100%;
-  opacity: 0.85;
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image: url("images/logo5.jpeg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    opacity: 0.85;
+    z-index: 0;
 }
+
 .hero h2,
 .hero p {
-  position: relative;
-  z-index: 1;
-  text-shadow: 2px 2px 8px black;
+    position: relative;
+    z-index: 1;
 }
 .hero h2 {
   font-size: 38px;
@@ -266,7 +270,7 @@ html[dir="rtl"] .recipe {
   <h2 data-i18n="contactTitle">Contactez-nous</h2>
   <p>
     📞 <strong data-i18n="phone">Téléphone :</strong>
-    +216 58 909 400
+    
   </p>
   <p>
     📞 <strong data-i18n="text">Livraison :</strong>
@@ -274,7 +278,7 @@ html[dir="rtl"] .recipe {
   </p>
   <p>
     📍 <strong data-i18n="address">Adresse :</strong>
-    rue de tripoli / avenue taieb mhiri mahdia
+    
   </p>
   <p class="example" data-i18n="example">
     Coordonnées fictives – à remplacer.
@@ -318,9 +322,9 @@ const translations = {
     ojjaIng: "Crevettes, calamars, moules, œufs, tomates, poivrons, ail, harissa, huile d'olive et épices.",
     ojjaPrep: "Faire revenir l'ail et les poivrons dans l'huile d'olive. Ajouter les tomates, la harissa et les épices. Incorporer les fruits de mer et laisser cuire. Ajouter les œufs et laisser mijoter jusqu'à cuisson.",
     contactTitle: "Contactez-nous",
-    phone: "Téléphone :",
+    phone: "Téléphone :  58 909 400",
     text: "Livraison :",
-    address: "Adresse :",
+    address: "Adresse : rue de taieb mhiri mahdia / devant village artisanal / avant clinique l'excellence",
     example: "Coordonnées fictives – à remplacer.",
     thanks: "Merci de votre visite !"
   },
@@ -347,9 +351,9 @@ const translations = {
     ojjaIng: "جمبري، حبار، بلح البحر، بيض، طماطم، فلفل، ثوم، هريسة، زيت زيتون وتوابل.",
     ojjaPrep: "اقلي الثوم والفلفل في زيت الزيتون. أضف الطماطم والهريسة والتوابل، ثم فواكه البحر واتركها تنضج. أضف البيض واترك العجة حتى تنضج.",
     contactTitle: "اتصلوا بنا",
-    phone: "الهاتف:",
+    phone: "الهاتف: 400 909 58",
     text: "التوصيل:",
-    address: "العنوان:",
+    address: "العنوان: شارع الطيب المهيري، المهدية / أمام القرية الحرفية / قبل مصحة ليكسيلانس",
     example: "معلومات تجريبية – يجب تغييرها.",
     thanks: "شكراً على زيارتكم!"
   },
@@ -376,9 +380,9 @@ const translations = {
     ojjaIng: "Shrimp, squid, mussels, eggs, tomatoes, peppers, garlic, harissa, olive oil and spices.",
     ojjaPrep: "Fry the garlic and peppers in olive oil. Add tomatoes, harissa and spices. Add the seafood and cook. Add the eggs and simmer until cooked.",
     contactTitle: "Contact Us",
-    phone: "Phone:",
+    phone: "Phone:  58 909 400",
     text: "Delivery:",
-    address: "Address:",
+    address: "Address: Taieb Mhiri Street, Mahdia / in front of the craft village / before L'Excellence clinic",
     example: "Fictional details – replace these.",
     thanks: "Thank you for visiting!"
   }
